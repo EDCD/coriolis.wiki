@@ -8,7 +8,9 @@
 
 ### Obtain both repositories
 
-    (cd $CORIOLIS_BASE && git clone https://github.com/cmdrmcdonald/coriolis-data.git)
+Note that if you want to carry out development for Coriolis you should fork both of the repositories named below and use your own copy for edits.
+
+    (cd $CORIOLIS_BASE && git clone https://github.com/edcd/coriolis-data.git)
 
     (cd $CORIOLIS_BASE && git clone https://github.com/edcd/coriolis.git)
 
