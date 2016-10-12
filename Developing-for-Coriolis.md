@@ -38,6 +38,10 @@ Once you have completed your edits you need to compile them:
 
     (cd $CORIOLIS_BASE/coriolis-data && npm start)
 
+test them and check for no errors:
+
+    (cd $CORIOLIS_BASE/coriolis-data && npm test)
+
 and install them in your local coriolis installation:
 
     (cd $CORIOLIS_BASE/coriolis && npm install ../coriolis-data)
