@@ -1,0 +1,55 @@
+## Setting up and running a local version of Coriolis
+
+### Environment setup
+
+    CORIOLIS_BASE=~/edcd
+    export CORIOLIS_BASE
+    mkdir -p $CORIOLIS_BASE
+
+### Obtain both repositories
+
+    (cd $CORIOLIS_BASE && git clone https://github.com/cmdrmcdonald/coriolis-data.git)
+
+    (cd $CORIOLIS_BASE && git clone https://github.com/edcd/coriolis.git)
+
+### Set up node dependencies
+
+    (cd $CORIOLIS_BASE/coriolis-data && npm install)
+
+    (cd $CORIOLIS_BASE/coriolis && npm install)
+
+### Start local coriolis
+
+    (cd $CORIOLIS_BASE/coriolis && npm start)
+
+At this point you should be able to access your local installation of Coriolis at http://localhost:3300/
+
+## Changing coriolis-data
+
+### Editing Coriolis data
+
+*Ensure that you are create a suitable branch of coriolis-data before carrying out edits*
+
+Edit the data as required.  Note that Coriolis IDs are not auto-generated so if you are adding new modules or similar you will need to manually find unused IDs for them.
+
+Once you have completed your edits you need to compile them:
+
+    (cd $CORIOLIS_BASE/coriolis-data && npm start)
+
+and install them in your local coriolis installation:
+
+    (cd $CORIOLIS_BASE/coriolis && npm install ../coriolis-data)
+
+then you can start your local coriolis instance with the updated data:
+
+    (cd $CORIOLIS_BASE/coriolis && npm start)
+
+### Editing Coriolis
+
+*Ensure that you are create a suitable branch of coriolis before carrying out edits*
+
+Edit the files as required.
+
+Once you have completed your edits you can start your local coriolis instance with the updated code:
+
+    (cd $CORIOLIS_BASE/coriolis && npm start)
