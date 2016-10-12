@@ -52,10 +52,13 @@ then you can start your local coriolis instance with the updated data:
 
 ### Editing Coriolis
 
-*Ensure that you are create a suitable branch of coriolis before carrying out edits*
-
-Edit the files as required.
+Coriolis is developed using the [Flow](http://nvie.com/posts/a-successful-git-branching-model/) model. In short create a "feature/*myfeature*" branch off of "develop", work on it, and merge with the "--no-ff" flag when done (or raise a PR if you don't have write access).
 
 Once you have completed your edits you can start your local coriolis instance with the updated code:
 
     (cd $CORIOLIS_BASE/coriolis && npm start)
+
+Test your edits and check for no errors before submitting:
+
+    (cd $CORIOLIS_BASE/coriolis && npm test)
+
