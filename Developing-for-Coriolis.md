@@ -50,7 +50,7 @@ then you can start your local coriolis instance with the updated data:
 
     (cd $CORIOLIS_BASE/coriolis && npm start)
 
-When done, merge your work back into the "develop" branch with the "--no-ff" flag (or raise a PR if you don't have write access).
+When done, merge your work back into the "develop" branch with the `--no-ff` flag (or raise a PR if you don't have write access).
 
 ### Editing Coriolis
 
@@ -64,4 +64,4 @@ Test your edits and check for no errors:
 
     (cd $CORIOLIS_BASE/coriolis && npm test)
 
-When done, merge your work back into the "develop" branch with the "--no-ff" flag (or raise a PR if you don't have write access).
+When done, merge your work back into the "develop" branch with the `--no-ff` flag (or raise a PR if you don't have write access).
