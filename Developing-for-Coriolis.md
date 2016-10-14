@@ -30,7 +30,7 @@ At this point you should be able to access your local installation of Coriolis a
 
 ### Editing Coriolis data
 
-*Ensure that you are create a suitable branch of coriolis-data before carrying out edits*
+Coriolis is developed using the [Flow](http://nvie.com/posts/a-successful-git-branching-model/) model. In short create a "feature/*myfeature*" branch off of the "develop" branch for your work.
 
 Edit the data as required.  Note that Coriolis IDs are not auto-generated so if you are adding new modules or similar you will need to manually find unused IDs for them.
 
@@ -50,9 +50,11 @@ then you can start your local coriolis instance with the updated data:
 
     (cd $CORIOLIS_BASE/coriolis && npm start)
 
+When done, merge your work back into the "develop" branch with the "--no-ff" flag (or raise a PR if you don't have write access).
+
 ### Editing Coriolis
 
-Coriolis is developed using the [Flow](http://nvie.com/posts/a-successful-git-branching-model/) model. In short create a "feature/*myfeature*" branch off of "develop" for your work.
+Coriolis is developed using the [Flow](http://nvie.com/posts/a-successful-git-branching-model/) model. In short create a "feature/*myfeature*" branch off of the "develop" branch for your work.
 
 Once you have completed your edits you can start your local coriolis instance with the updated code:
 
