@@ -1,6 +1,7 @@
 ## Setting up and running a local version of Coriolis
 
 ### Environment setup
+Scripts require a bash environment. Love windows? https://msdn.microsoft.com/en-gb/commandline/wsl/about
 
     CORIOLIS_BASE=~/edcd
     export CORIOLIS_BASE
