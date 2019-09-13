@@ -1,7 +1,7 @@
 ## Setting up and running a local version of Coriolis
 
 ### Environment setup
-Scripts require a bash environment. Love windows? https://msdn.microsoft.com/en-gb/commandline/wsl/about
+It is recommended to place both coriolis and coriolis-data into a shared folder. As an example `edcd` is chosen in this case. It is not mandatory to do so and it is not mandatory to create the variable `CORIOLIS_BASE`.
 
     CORIOLIS_BASE=~/edcd
     export CORIOLIS_BASE
